@@ -153,7 +153,7 @@ public class Lesson_2 {
         }
     }
     public static int[] createArray(int len, int initialValue) {
-        System.out.println("14.");
+        System.out.println("14");
         int[] arr = new int[len];
         for (int i = 0; i < len; i++) {
             arr[i] = initialValue;
